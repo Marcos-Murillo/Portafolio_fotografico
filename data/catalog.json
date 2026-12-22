@@ -1,0 +1,575 @@
+{
+  "rooms": [
+    {
+      "id": "eventos",
+      "index": "01",
+      "title": "Eventos",
+      "year": "2026",
+      "line": "Nights, gatherings, and the people who fill a room.",
+      "hint": "Scroll to walk along the wall",
+      "motion": "lateral",
+      "works": [
+        {
+          "id": "e7d54e57-17cc-4d2b-87bb-6b377b05d9f6",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/e7d54e57-17cc-4d2b-87bb-6b377b05d9f6_rw_1200.jpg?h=d6c2fd3116f839bbd5bc29e168a21c1c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/e7d54e57-17cc-4d2b-87bb-6b377b05d9f6_rw_1920.jpg?h=bb8ec0192a9c9488a7c654a829dd646c"
+        },
+        {
+          "id": "f753c84e-df23-48c7-8561-e4396690df08",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/f753c84e-df23-48c7-8561-e4396690df08_rw_1200.jpg?h=a541c48d54d86e05ac088d8a088f6724",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/f753c84e-df23-48c7-8561-e4396690df08_rw_1920.jpg?h=36eb239f27bdfbe60ef7f82d49cb5026"
+        },
+        {
+          "id": "035e4fef-e925-4124-943e-ec6b4ad5f497",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/035e4fef-e925-4124-943e-ec6b4ad5f497_rw_1200.jpg?h=5059153c9744fbb510f958c43022f34f",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/035e4fef-e925-4124-943e-ec6b4ad5f497_rw_1920.jpg?h=ad0ec2d7c0875b5c3ca6c74bfc8e3be3"
+        },
+        {
+          "id": "97fff0ed-a50c-4788-9336-2b079c2b19b2",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/97fff0ed-a50c-4788-9336-2b079c2b19b2_rw_1200.jpg?h=fb11ad9ccf6d8a7a7bc5ff4e6aeddc50",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/97fff0ed-a50c-4788-9336-2b079c2b19b2_rw_1920.jpg?h=4542a341e5052970916fa925b970b39b"
+        },
+        {
+          "id": "e8a1ffde-396c-4c56-983f-8bdc4ea5a526",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/e8a1ffde-396c-4c56-983f-8bdc4ea5a526_rw_1200.jpg?h=cd235c5bf67a7d9abdb7606788bd9764",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/e8a1ffde-396c-4c56-983f-8bdc4ea5a526_rw_1920.jpg?h=02ae4ff959910b523ab381704bd312a9"
+        },
+        {
+          "id": "9ccdfb0b-ad32-4341-ae74-b0219340d3e0",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9ccdfb0b-ad32-4341-ae74-b0219340d3e0_rw_1200.jpg?h=c6152821f3fda178602cb374797efb1a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9ccdfb0b-ad32-4341-ae74-b0219340d3e0_rw_1920.jpg?h=8be7afb8d83a65df1695c012c4b7f299"
+        },
+        {
+          "id": "2a249f48-c879-4e3f-ac93-a40757b74469",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2a249f48-c879-4e3f-ac93-a40757b74469_rw_1200.jpg?h=02b860d314caafd99d337b2629009c1e",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2a249f48-c879-4e3f-ac93-a40757b74469_rw_1920.jpg?h=4f3be4ccaf213482567cd9aeb378a0cb"
+        },
+        {
+          "id": "4c49cb34-ac2d-4910-9975-3f406fa583a8",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4c49cb34-ac2d-4910-9975-3f406fa583a8_rw_1200.jpg?h=2b08e399cbcf2d44422a06988dea82e1",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4c49cb34-ac2d-4910-9975-3f406fa583a8_rw_1920.jpg?h=181778fbff8224f796fee7dec560e6b9"
+        },
+        {
+          "id": "b3d65a21-71de-48af-a32e-29737e762d0a",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b3d65a21-71de-48af-a32e-29737e762d0a_rw_1200.jpg?h=8cac6d75987b819360a9428c4de45b27",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b3d65a21-71de-48af-a32e-29737e762d0a_rw_1920.jpg?h=590daddf93059b503b0a2d675e7245d7"
+        },
+        {
+          "id": "91c7684a-4b76-43b6-88e2-ba86a41978e1",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/91c7684a-4b76-43b6-88e2-ba86a41978e1_rw_1200.jpg?h=37f3caf5cd4eafaac3bd7847db718c4f",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/91c7684a-4b76-43b6-88e2-ba86a41978e1_rw_1920.jpg?h=245340a73120bf5fbc22924893bddbcf"
+        },
+        {
+          "id": "ff6c9952-9b42-460c-af01-3c82f53e577c",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/ff6c9952-9b42-460c-af01-3c82f53e577c_rw_1200.jpg?h=611fa159a85584f8938f954f0f1c667a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/ff6c9952-9b42-460c-af01-3c82f53e577c_rw_1920.jpg?h=2f0cce41020d02af50f99779c5e12f03"
+        },
+        {
+          "id": "dff59dff-2e6e-44d7-a177-f493f93dfa05",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/dff59dff-2e6e-44d7-a177-f493f93dfa05_rw_1200.jpg?h=7313a9ba22a02af77b7d1b86aa4402bc",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/dff59dff-2e6e-44d7-a177-f493f93dfa05_rw_1920.jpg?h=8c6bc6fdf3ecf2967d1a29bad80a785a"
+        },
+        {
+          "id": "9e835c60-f693-4ba3-bf67-eb21b363d16d",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9e835c60-f693-4ba3-bf67-eb21b363d16d_rw_1200.jpg?h=7c0216fb34aef98e4bff1d3eeb320539",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9e835c60-f693-4ba3-bf67-eb21b363d16d_rw_1920.jpg?h=4c5ff74e12ae0e78264eb39f4ee32531"
+        },
+        {
+          "id": "51da60ac-7365-4a42-9091-020c9fe0d7ec",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/51da60ac-7365-4a42-9091-020c9fe0d7ec_rw_1200.jpg?h=4fbe007be8e229568f4975828b93a85c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/51da60ac-7365-4a42-9091-020c9fe0d7ec_rw_1920.jpg?h=ccb4df5b451eddd4bbc704b4519fd72c"
+        },
+        {
+          "id": "48f19546-09a7-4ba3-8a20-5f63baa9c040",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/48f19546-09a7-4ba3-8a20-5f63baa9c040_rw_1200.jpg?h=8d36076e8056e35755673b3d6c488650",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/48f19546-09a7-4ba3-8a20-5f63baa9c040_rw_1920.jpg?h=9206e9afecb381f3df4caafe7efc411e"
+        },
+        {
+          "id": "d9138da3-2d6a-4cf8-81b3-d1cef8b684e8",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/d9138da3-2d6a-4cf8-81b3-d1cef8b684e8_rw_1200.jpg?h=85968224bc97c4ddde730e1608a10b55",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/d9138da3-2d6a-4cf8-81b3-d1cef8b684e8_rw_1920.jpg?h=0cb2da5196141110bd165d7ed107242e"
+        },
+        {
+          "id": "af580aa6-23d2-419b-8a76-ed5981d5c276",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/af580aa6-23d2-419b-8a76-ed5981d5c276_rw_1200.jpg?h=9a802468979be8041bcf65c0c5f6524b",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/af580aa6-23d2-419b-8a76-ed5981d5c276_rw_1920.jpg?h=f7c814ad801368d90f11f3ca91b62818"
+        },
+        {
+          "id": "7114f3e8-374f-496f-a784-dd36141ed957",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/7114f3e8-374f-496f-a784-dd36141ed957_rw_1200.jpg?h=5615552a027acbbdfefb20fd8ebf8296",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/7114f3e8-374f-496f-a784-dd36141ed957_rw_1920.jpg?h=667ee5451b518516e02d754fe02d7306"
+        }
+      ]
+    },
+    {
+      "id": "videos",
+      "index": "02",
+      "title": "Videos",
+      "year": "2026",
+      "line": "Screening room. The lights go down.",
+      "hint": "Scroll to step closer to the screen",
+      "motion": "dolly",
+      "works": [],
+      "video": "https://www-ccv.adobe.io/v1/player/ccv/Eanq9txXMdS/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    },
+    {
+      "id": "concert",
+      "index": "03",
+      "title": "Concert",
+      "year": "2025",
+      "line": "Sound, sweat, and the second the room lifts.",
+      "hint": "Scroll — frames arrive from both sides",
+      "motion": "slide",
+      "works": [
+        {
+          "id": "6c5a0478-17d1-4f0d-b92c-0d03bc990943",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/6c5a0478-17d1-4f0d-b92c-0d03bc990943_rw_1200.jpg?h=54e79f49c07c51cdcad24f5023d2ed5c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/6c5a0478-17d1-4f0d-b92c-0d03bc990943_rw_1920.jpg?h=b69753737493e0262beaa61485e4fde3"
+        },
+        {
+          "id": "3defbed4-7ca8-4900-bcf6-f5aab5ad2c5a",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/3defbed4-7ca8-4900-bcf6-f5aab5ad2c5a_rw_1200.jpg?h=b9b9c320e69a14ef2ee01615a8e0552c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/3defbed4-7ca8-4900-bcf6-f5aab5ad2c5a_rw_1200.jpg?h=b9b9c320e69a14ef2ee01615a8e0552c"
+        },
+        {
+          "id": "67c0d85a-4d9e-4849-b9ca-89b1d05ae02f",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/67c0d85a-4d9e-4849-b9ca-89b1d05ae02f_rw_1200.jpg?h=a130d7c643ffe515b9f9c5184703fe48",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/67c0d85a-4d9e-4849-b9ca-89b1d05ae02f_rw_1920.jpg?h=a934b654baf4c367a8acfafdc41fe3d3"
+        },
+        {
+          "id": "66f68c8b-187b-4162-a42b-0ea7495fc964",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/66f68c8b-187b-4162-a42b-0ea7495fc964_rw_1200.jpg?h=159b99adacd179ca71fdb8bc97ce9f5b",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/66f68c8b-187b-4162-a42b-0ea7495fc964_rw_1920.jpg?h=5bd8cdee5df79c542228f3a479af6455"
+        },
+        {
+          "id": "db7c8e60-ce84-424a-b1a8-da03fe184f94",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/db7c8e60-ce84-424a-b1a8-da03fe184f94_rw_1200.jpg?h=99246faaa51064f34d72a4c4194896b1",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/db7c8e60-ce84-424a-b1a8-da03fe184f94_rw_1200.jpg?h=99246faaa51064f34d72a4c4194896b1"
+        },
+        {
+          "id": "1bed85ce-89f2-4f21-8569-d13f1c9114c4",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1bed85ce-89f2-4f21-8569-d13f1c9114c4_rw_1200.jpg?h=123a3de34611e4033d15bfe5da75462d",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1bed85ce-89f2-4f21-8569-d13f1c9114c4_rw_1920.jpg?h=b9f7ca5e5b791d93cf0529f4484d8243"
+        },
+        {
+          "id": "ddbfc525-4b32-494d-bc8b-236dbc182abf",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/ddbfc525-4b32-494d-bc8b-236dbc182abf_rw_1200.jpg?h=c5aa1d490ec65a921e8f30f9fddd649b",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/ddbfc525-4b32-494d-bc8b-236dbc182abf_rw_1920.jpg?h=5e09a91926faa98ef778dcdad0b935a4"
+        },
+        {
+          "id": "a3714a8f-a96f-4511-92f3-757cd6d25ce5",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a3714a8f-a96f-4511-92f3-757cd6d25ce5_rw_1200.jpg?h=582b3a6a1cf80a73a56947ba720c352d",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a3714a8f-a96f-4511-92f3-757cd6d25ce5_rw_1920.jpg?h=a9caf5fc13780a7c7688e770a69aa292"
+        },
+        {
+          "id": "8ed57676-5c1c-4594-95d4-242fa2190a43",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8ed57676-5c1c-4594-95d4-242fa2190a43_rw_1200.jpg?h=b20fd791b4b893a693ecfebb02e23ff1",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8ed57676-5c1c-4594-95d4-242fa2190a43_rw_1920.jpg?h=1d48bd6943e4e5c7b9ada809659b6be7"
+        },
+        {
+          "id": "bdc15f79-7cd0-4a5b-8d05-9d0b04f1741e",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/bdc15f79-7cd0-4a5b-8d05-9d0b04f1741e_rw_1200.jpg?h=c8ee5f4d4b73625e65c9d8203d619941",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/bdc15f79-7cd0-4a5b-8d05-9d0b04f1741e_rw_1920.jpg?h=c278519fe2a2a2eabf2499edabf78c49"
+        },
+        {
+          "id": "53036825-927c-42ee-b1d9-7fe1d18c42bd",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/53036825-927c-42ee-b1d9-7fe1d18c42bd_rw_1200.jpg?h=75ef1872916d608248eb64e6bf60a724",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/53036825-927c-42ee-b1d9-7fe1d18c42bd_rw_1200.jpg?h=75ef1872916d608248eb64e6bf60a724"
+        },
+        {
+          "id": "e6dc0ccb-23e0-4938-97e7-44709510f4cd",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/e6dc0ccb-23e0-4938-97e7-44709510f4cd_rw_1200.jpg?h=0c0078724861331eb40fc11287aebd75",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/e6dc0ccb-23e0-4938-97e7-44709510f4cd_rw_1920.jpg?h=0d1303c2d8640bb11b731c3a22c656a0"
+        },
+        {
+          "id": "eb7581a6-38ca-4eaa-9a78-c1ffb5068ba9",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/eb7581a6-38ca-4eaa-9a78-c1ffb5068ba9_rw_1200.jpg?h=a79c6b5ba64ab405d565eda2fc1608e2",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/eb7581a6-38ca-4eaa-9a78-c1ffb5068ba9_rw_1200.jpg?h=a79c6b5ba64ab405d565eda2fc1608e2"
+        },
+        {
+          "id": "a2e84691-6c89-4248-9ba2-b356e5569d73",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a2e84691-6c89-4248-9ba2-b356e5569d73_rw_1200.jpg?h=53641a7782344ed8760a64590e9f697d",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a2e84691-6c89-4248-9ba2-b356e5569d73_rw_1200.jpg?h=53641a7782344ed8760a64590e9f697d"
+        },
+        {
+          "id": "7f9e757f-5226-4f04-a539-116dba60c7f5",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/7f9e757f-5226-4f04-a539-116dba60c7f5_rw_1200.jpg?h=6a8d42d61c09802d635fbfc4379d474b",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/7f9e757f-5226-4f04-a539-116dba60c7f5_rw_1920.jpg?h=40c4fb7777378de3fa9a447ce860674b"
+        },
+        {
+          "id": "3bae96e3-ff27-4e83-9e7f-ba93d7dc96f2",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/3bae96e3-ff27-4e83-9e7f-ba93d7dc96f2_rw_1200.jpg?h=730357ae8bbbe7cd4d696bf3d7e562fe",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/3bae96e3-ff27-4e83-9e7f-ba93d7dc96f2_rw_1200.jpg?h=730357ae8bbbe7cd4d696bf3d7e562fe"
+        },
+        {
+          "id": "1187e3be-3e9d-4024-8c2c-16f4553db97c",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1187e3be-3e9d-4024-8c2c-16f4553db97c_rw_1200.jpg?h=a3b552ae025dd11241db2dab70d59cb7",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1187e3be-3e9d-4024-8c2c-16f4553db97c_rw_1920.jpg?h=3a30b22ff49ce82b000189d50bbcb4de"
+        },
+        {
+          "id": "51089682-e5f2-487f-8cc3-b3582644d65b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/51089682-e5f2-487f-8cc3-b3582644d65b_rw_1200.jpg?h=e292c030aa87267188acc33ac7830302",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/51089682-e5f2-487f-8cc3-b3582644d65b_rw_1920.jpg?h=61d5c398ba9056fcebcc3852efcd4d0e"
+        },
+        {
+          "id": "7b25d359-88aa-411d-8a0d-84e3cc3883ff",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/7b25d359-88aa-411d-8a0d-84e3cc3883ff_rw_1200.jpg?h=61661e2856e7b58c81741747e8a592e6",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/7b25d359-88aa-411d-8a0d-84e3cc3883ff_rw_1920.jpg?h=26433df472bb0975afd42d4a27e6a0e2"
+        },
+        {
+          "id": "026f4e46-1569-422a-aaa9-26a94edbe534",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/026f4e46-1569-422a-aaa9-26a94edbe534_rw_1200.jpg?h=69df7722fb676cd04bb807dba044b4c0",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/026f4e46-1569-422a-aaa9-26a94edbe534_rw_1200.jpg?h=69df7722fb676cd04bb807dba044b4c0"
+        },
+        {
+          "id": "67c34ec2-0a3b-4682-b157-cc2df176df0d",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/67c34ec2-0a3b-4682-b157-cc2df176df0d_rw_1200.jpg?h=c9a3432c2be973efe78c6ed22fb243f7",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/67c34ec2-0a3b-4682-b157-cc2df176df0d_rw_1920.jpg?h=886fbb83b1dec04987b6b7dc9de48e20"
+        },
+        {
+          "id": "a03c1805-a79c-4488-8944-b26b1bce5860",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a03c1805-a79c-4488-8944-b26b1bce5860_rw_1200.jpg?h=6ad5e8a00bb7483a925b8ac7923733ae",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a03c1805-a79c-4488-8944-b26b1bce5860_rw_1920.jpg?h=7bc24abe22bddb532f284098eff43dc7"
+        },
+        {
+          "id": "906b39d4-d807-4136-bb06-fe5664cbae8d",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/906b39d4-d807-4136-bb06-fe5664cbae8d_rw_1200.jpg?h=9f00ebce5f6fdad21d706d49a1a2e1ff",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/906b39d4-d807-4136-bb06-fe5664cbae8d_rw_1920.jpg?h=b2284d93d12dce22b7eefb07a545ee8e"
+        },
+        {
+          "id": "aa606628-545f-4524-a33c-8604c5242d0b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/aa606628-545f-4524-a33c-8604c5242d0b_rw_1200.jpg?h=df0e13da7f9c5fa111fdfd48dd1b7db1",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/aa606628-545f-4524-a33c-8604c5242d0b_rw_1920.jpg?h=d62946fdb330d7e13c8e73a798823cfc"
+        },
+        {
+          "id": "3ba99e64-272c-4a55-bbdd-149d1c55c8fe",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/3ba99e64-272c-4a55-bbdd-149d1c55c8fe_rw_1200.jpg?h=29229d09e476eaa1684bc9aa433c217a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/3ba99e64-272c-4a55-bbdd-149d1c55c8fe_rw_1920.jpg?h=f8f928966d0d9ebe4167048d7db833bf"
+        },
+        {
+          "id": "6291067c-79c4-43af-903b-f664c6b992de",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/6291067c-79c4-43af-903b-f664c6b992de_rw_1200.jpg?h=bbb0f188a9ea29f816d8a6924fa75330",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/6291067c-79c4-43af-903b-f664c6b992de_rw_1920.jpg?h=e170e805ccf68c91f234ab3342b0cf91"
+        },
+        {
+          "id": "a9f01175-29c6-4b75-b1ea-14f54a38c9a9",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a9f01175-29c6-4b75-b1ea-14f54a38c9a9_rw_1200.jpg?h=bfe29823d1b03e0986c23c38fb244ad8",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a9f01175-29c6-4b75-b1ea-14f54a38c9a9_rw_1920.jpg?h=f44264310f950e8b1fa3b1ec1113306e"
+        },
+        {
+          "id": "b75e37a2-cfd5-499f-9e82-bd3b90c0bb1d",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b75e37a2-cfd5-499f-9e82-bd3b90c0bb1d_rw_1200.jpg?h=b9c56c901f9249d05b09c52497d3bf74",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b75e37a2-cfd5-499f-9e82-bd3b90c0bb1d_rw_1920.jpg?h=fb59c98bb28c0e2bfb3339f6f34cd3f5"
+        },
+        {
+          "id": "646ac9cb-7c4f-4f2b-b5aa-86da84316102",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/646ac9cb-7c4f-4f2b-b5aa-86da84316102_rw_1200.jpg?h=9d344dab4f21e2f10f87dc0e3b86e837",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/646ac9cb-7c4f-4f2b-b5aa-86da84316102_rw_1920.jpg?h=18c5aca6b0ef5ae4f7bf7aac9d89952d"
+        },
+        {
+          "id": "12e937a7-7a2c-40d3-b91f-f37671954eea",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/12e937a7-7a2c-40d3-b91f-f37671954eea_rw_1200.jpg?h=36b00e45df27ae879e2387cf2d55a81a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/12e937a7-7a2c-40d3-b91f-f37671954eea_rw_1920.jpg?h=ec06e213ee5ed66215b3be4b45d1c63f"
+        },
+        {
+          "id": "14fdfe57-0d08-4260-8b75-2f8e752ed8cc",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/14fdfe57-0d08-4260-8b75-2f8e752ed8cc_rw_1200.jpg?h=11d8b6fe95aa5ac8b6def6cfd06a1f54",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/14fdfe57-0d08-4260-8b75-2f8e752ed8cc_rw_1920.jpg?h=fdaa56b36cad85e99c574983dda9f216"
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "index": "04",
+      "title": "Studio",
+      "year": "2025",
+      "line": "Directed light. A person, held still.",
+      "hint": "Scroll — the center of the room comes into focus",
+      "motion": "focus",
+      "works": [
+        {
+          "id": "8c20707c-ca8c-4be7-8bc2-a282b4c096ab",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8c20707c-ca8c-4be7-8bc2-a282b4c096ab_rw_1200.jpg?h=a2aa3d1654d075d49642afa676bdf0b3",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8c20707c-ca8c-4be7-8bc2-a282b4c096ab_rw_1920.jpg?h=046f8547980328b298aa28f8834ee8ac"
+        },
+        {
+          "id": "cdf6538b-7df5-47fb-83d6-a6444f982c99",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/cdf6538b-7df5-47fb-83d6-a6444f982c99_rw_1200.jpg?h=988ac0965c36a3842473d5a87a6fe0fe",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/cdf6538b-7df5-47fb-83d6-a6444f982c99_rw_1920.jpg?h=83bf11322ce9e43323b4f6936d3dd6a6"
+        },
+        {
+          "id": "8987667b-115b-4e02-a3c8-e908a28e9fdf",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8987667b-115b-4e02-a3c8-e908a28e9fdf_rw_1200.jpg?h=69f14e1a715ddf9db89c2c1eaa92c496",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8987667b-115b-4e02-a3c8-e908a28e9fdf_rw_1920.jpg?h=a526425004796bd48356649e7a304802"
+        },
+        {
+          "id": "b1c48bec-a9a9-418f-9c07-804cf51fb75d",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b1c48bec-a9a9-418f-9c07-804cf51fb75d_rw_1200.jpg?h=42dcd3148b20fc43e2c7ee83873f57d2",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b1c48bec-a9a9-418f-9c07-804cf51fb75d_rw_1920.jpg?h=2fa62b7fc8f0888f305389bfa13fbb96"
+        },
+        {
+          "id": "2f9866b0-8754-42aa-85c7-1cab8736ccc9",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2f9866b0-8754-42aa-85c7-1cab8736ccc9_rw_1200.jpg?h=d87f5213f92c0f2d3ceb2563ba1f10cf",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2f9866b0-8754-42aa-85c7-1cab8736ccc9_rw_1200.jpg?h=d87f5213f92c0f2d3ceb2563ba1f10cf"
+        },
+        {
+          "id": "4a6f2764-81aa-437c-9a08-459889cc8239",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4a6f2764-81aa-437c-9a08-459889cc8239_rw_1200.jpg?h=eae4225f98b2a29ccc2cd365dece9a77",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4a6f2764-81aa-437c-9a08-459889cc8239_rw_1200.jpg?h=eae4225f98b2a29ccc2cd365dece9a77"
+        },
+        {
+          "id": "1894ea92-dcb8-44d0-9dce-e4b83f75cbc1",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1894ea92-dcb8-44d0-9dce-e4b83f75cbc1_rw_1200.jpg?h=221b6f8c4366692fd3ac12c90e48dd15",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1894ea92-dcb8-44d0-9dce-e4b83f75cbc1_rw_1920.jpg?h=b28d886237b37deff75c6705e80a5627"
+        },
+        {
+          "id": "9fa4d3d7-4dee-44e5-a3c5-17cde16e5c6b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9fa4d3d7-4dee-44e5-a3c5-17cde16e5c6b_rw_1200.jpg?h=58259e89a3d8857e6657438209017812",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9fa4d3d7-4dee-44e5-a3c5-17cde16e5c6b_rw_1920.jpg?h=fc3e52e5f32bb80c2ee4b8d05be75df9"
+        },
+        {
+          "id": "4efe13e3-569b-4875-9e98-f4cd3f91811a",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4efe13e3-569b-4875-9e98-f4cd3f91811a_rw_1200.jpg?h=94a832046c6c005f1419a7808a2f6930",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4efe13e3-569b-4875-9e98-f4cd3f91811a_rw_1920.jpg?h=9847419112cb41c57bb836fd2c196b78"
+        },
+        {
+          "id": "61790fc3-39ab-46da-a1f5-8345975c4ffa",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/61790fc3-39ab-46da-a1f5-8345975c4ffa_rw_1200.jpg?h=dde47459f9aac6635fa019131dfdb087",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/61790fc3-39ab-46da-a1f5-8345975c4ffa_rw_1920.jpg?h=a075dd45239177e44345c62e4f223ab7"
+        },
+        {
+          "id": "1d9b496b-020f-44d8-a422-7b45c9f33a47",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1d9b496b-020f-44d8-a422-7b45c9f33a47_rw_1200.jpg?h=52287096abfee32007cbb3304ef9eb2e",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1d9b496b-020f-44d8-a422-7b45c9f33a47_rw_1920.jpg?h=c2a84545bf1eccd53cb6f514f07d5418"
+        },
+        {
+          "id": "a99436d8-3524-4dd8-8641-899d1ba03a81",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a99436d8-3524-4dd8-8641-899d1ba03a81_rw_1200.jpg?h=da95849d1771cb174b5863d246ce50eb",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a99436d8-3524-4dd8-8641-899d1ba03a81_rw_1920.jpg?h=bdcfafeecb1bd359233965ce79c90a01"
+        },
+        {
+          "id": "2d60b723-5d0f-4b15-a879-72e284d726b0",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2d60b723-5d0f-4b15-a879-72e284d726b0_rw_600.jpg?h=aa01b7a6fc1e8e883409b4504c1cc469",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2d60b723-5d0f-4b15-a879-72e284d726b0_rw_600.jpg?h=aa01b7a6fc1e8e883409b4504c1cc469"
+        },
+        {
+          "id": "b536b9cd-fb6a-476e-9f10-5d0abf1cbc2c",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b536b9cd-fb6a-476e-9f10-5d0abf1cbc2c_rw_600.jpg?h=a0324c496d5493eb51444572b750539c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b536b9cd-fb6a-476e-9f10-5d0abf1cbc2c_rw_600.jpg?h=a0324c496d5493eb51444572b750539c"
+        },
+        {
+          "id": "962fe72e-0122-42ec-95fa-5f6ec6d515a8",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/962fe72e-0122-42ec-95fa-5f6ec6d515a8_rw_600.jpg?h=dfd4e8a970a784fd1a8f34f942ac7c23",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/962fe72e-0122-42ec-95fa-5f6ec6d515a8_rw_600.jpg?h=dfd4e8a970a784fd1a8f34f942ac7c23"
+        },
+        {
+          "id": "0148dc1c-ffd6-4f05-9315-a7149e78ad39",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0148dc1c-ffd6-4f05-9315-a7149e78ad39_rw_600.jpg?h=db054984ab294d964aeb207a78be43fe",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0148dc1c-ffd6-4f05-9315-a7149e78ad39_rw_600.jpg?h=db054984ab294d964aeb207a78be43fe"
+        },
+        {
+          "id": "968f83cd-6e62-469b-a1f7-a50cd1f1fac5",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/968f83cd-6e62-469b-a1f7-a50cd1f1fac5_rw_1200.jpg?h=e59949c65223a7052ae94244fce63274",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/968f83cd-6e62-469b-a1f7-a50cd1f1fac5_rw_1920.jpg?h=3295e070dfdb1d37cccc7a974602355b"
+        },
+        {
+          "id": "85e8cd2a-3e31-45c3-b266-989230521512",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/85e8cd2a-3e31-45c3-b266-989230521512_rw_1200.jpg?h=8f8b1b85e4df15d760a7d2e50b262f41",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/85e8cd2a-3e31-45c3-b266-989230521512_rw_1920.jpg?h=dfb57f730ac00f04dcda4ef419337bef"
+        },
+        {
+          "id": "2ce31604-4557-4078-be82-98c06ecc5b9c",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2ce31604-4557-4078-be82-98c06ecc5b9c_rw_1200.jpg?h=df8ee4547963532f8800b2be420e5aa1",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/2ce31604-4557-4078-be82-98c06ecc5b9c_rw_1920.jpg?h=eb42e5368131aa44bc05d81216f04c04"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "index": "05",
+      "title": "Sport",
+      "year": "2025",
+      "line": "Bodies in motion, caught before they land.",
+      "hint": "Scroll — this room moves faster",
+      "motion": "rush",
+      "works": [
+        {
+          "id": "9234e564-1cfa-451d-80f6-114e90b9cf23",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9234e564-1cfa-451d-80f6-114e90b9cf23_rw_1200.jpg?h=e6a7b7f1997899503f21656b146f78dc",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9234e564-1cfa-451d-80f6-114e90b9cf23_rw_1920.jpg?h=ceae44caf22565ded96f62cdcd97b2f4"
+        },
+        {
+          "id": "72f7c92b-bf99-4162-9fa1-8a72ecb94be0",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/72f7c92b-bf99-4162-9fa1-8a72ecb94be0_rw_1200.jpg?h=2a64a7644be84fc399f1767cd3caf4d6",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/72f7c92b-bf99-4162-9fa1-8a72ecb94be0_rw_1920.jpg?h=59c0c99cf4f5d864391ee0b1c44bee7b"
+        },
+        {
+          "id": "32e7020c-92ad-4151-99c1-4805993c2e7b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/32e7020c-92ad-4151-99c1-4805993c2e7b_rw_1200.jpg?h=a7b6a9d338378a59a1d52d83e20b8bfc",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/32e7020c-92ad-4151-99c1-4805993c2e7b_rw_1920.jpg?h=2e73638682cf34751ba09a76025f98de"
+        },
+        {
+          "id": "58999800-ed34-4a00-8ede-72ca45203ee8",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/58999800-ed34-4a00-8ede-72ca45203ee8_rw_1200.jpg?h=d230c0dcd750ea53f41524dd853137b6",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/58999800-ed34-4a00-8ede-72ca45203ee8_rw_1920.jpg?h=c731c4d8a6ed112bcafbca3afe310398"
+        },
+        {
+          "id": "a393d02d-0ff1-4c02-97bd-a86b21a9b4cc",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a393d02d-0ff1-4c02-97bd-a86b21a9b4cc_rw_1200.jpg?h=f70817fd7002b3000376c942718494fd",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/a393d02d-0ff1-4c02-97bd-a86b21a9b4cc_rw_1920.jpg?h=19123bcf774b83f569dabf8b7f114a5a"
+        },
+        {
+          "id": "b9c121e0-8685-4ca6-9d77-ae3d44481cca",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b9c121e0-8685-4ca6-9d77-ae3d44481cca_rw_1200.jpg?h=f3c7c6fe94de5494ec1e40b14dfb86c1",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b9c121e0-8685-4ca6-9d77-ae3d44481cca_rw_1920.jpg?h=4433e0377be4ff637a6cc0a0e1ac3534"
+        },
+        {
+          "id": "9e6fb1f8-e48d-4e90-b325-3303889ab3de",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9e6fb1f8-e48d-4e90-b325-3303889ab3de_rw_1200.jpg?h=5d6398148bfb4e3b0f8a22123374a19e",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/9e6fb1f8-e48d-4e90-b325-3303889ab3de_rw_1920.jpg?h=40c77f0f91c455bd5cebd5a2953fc1b3"
+        },
+        {
+          "id": "261edf46-034f-4902-a36a-b1f74e75da3f",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/261edf46-034f-4902-a36a-b1f74e75da3f_rw_1200.jpg?h=31db117433edc29871db12243b49a78f",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/261edf46-034f-4902-a36a-b1f74e75da3f_rw_1920.jpg?h=2d15c67fe102e316295ced4f7c366aa6"
+        },
+        {
+          "id": "0eee4c75-24da-44ff-bab6-ade47a785dbc",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0eee4c75-24da-44ff-bab6-ade47a785dbc_rw_1200.jpg?h=d6962120143172ccc7900cbee8c9f114",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0eee4c75-24da-44ff-bab6-ade47a785dbc_rw_1920.jpg?h=8851c744f09b828d765dc102a8be6679"
+        },
+        {
+          "id": "20863a16-f8f8-4ee6-8dba-f25a223ff899",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/20863a16-f8f8-4ee6-8dba-f25a223ff899_rw_1200.jpg?h=3e2629ee0e19682bf3653161ab8f41c7",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/20863a16-f8f8-4ee6-8dba-f25a223ff899_rw_1920.jpg?h=3a4fa7d918c849967ccca446f48628b5"
+        },
+        {
+          "id": "37af5a8b-73f6-44db-b5cf-676ae90a5cd5",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/37af5a8b-73f6-44db-b5cf-676ae90a5cd5_rw_1200.jpg?h=e6ff67ee20e5538250d34817f3bb8ff5",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/37af5a8b-73f6-44db-b5cf-676ae90a5cd5_rw_1920.jpg?h=65f6b947995e95c1e542b71f1ae25ef5"
+        },
+        {
+          "id": "0a9dfb21-2992-432f-aa82-52b4db783a4b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0a9dfb21-2992-432f-aa82-52b4db783a4b_rw_1200.jpg?h=d02601dd738505bb2c8876c425b69069",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0a9dfb21-2992-432f-aa82-52b4db783a4b_rw_1920.jpg?h=3091b246e69b1c223b40bec77d4fbf6c"
+        },
+        {
+          "id": "b6e1e609-54e5-444b-8497-c0cee439372a",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b6e1e609-54e5-444b-8497-c0cee439372a_rw_1200.jpg?h=7f9f446df0e10730c4020de1dc128ec3",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b6e1e609-54e5-444b-8497-c0cee439372a_rw_1920.jpg?h=a9c055004302344d0c5a51e33e2779fc"
+        },
+        {
+          "id": "949c865e-69f3-4d96-87be-ac332485eeb7",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/949c865e-69f3-4d96-87be-ac332485eeb7_rw_1200.jpg?h=cf63b09a019d03d4645c3a6f16e17124",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/949c865e-69f3-4d96-87be-ac332485eeb7_rw_1920.jpg?h=046fed438fb8a1b27d5e21852c1ceab2"
+        },
+        {
+          "id": "bf231f34-e842-4c3a-b198-4d17ad623e93",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/bf231f34-e842-4c3a-b198-4d17ad623e93_rw_1200.jpg?h=e0f160dbdc84d9656f87dd8714ac633e",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/bf231f34-e842-4c3a-b198-4d17ad623e93_rw_1200.jpg?h=e0f160dbdc84d9656f87dd8714ac633e"
+        },
+        {
+          "id": "88189721-e8be-423f-ae80-a637f558dbfb",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/88189721-e8be-423f-ae80-a637f558dbfb_rw_1200.jpg?h=ce477ae46f57d1c668fa9bc2e65d8573",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/88189721-e8be-423f-ae80-a637f558dbfb_rw_1920.jpg?h=ead83fa3a3415b0feea3fe5ea13aaa7a"
+        },
+        {
+          "id": "08062706-813d-4377-a94f-8fee7c39d54f",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/08062706-813d-4377-a94f-8fee7c39d54f_rw_1200.jpg?h=6ce1344087aaa74d8a795004164159d6",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/08062706-813d-4377-a94f-8fee7c39d54f_rw_1200.jpg?h=6ce1344087aaa74d8a795004164159d6"
+        },
+        {
+          "id": "4ed618c1-99d6-4ab6-a79b-f734cd5bffd9",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4ed618c1-99d6-4ab6-a79b-f734cd5bffd9_rw_1200.jpg?h=452e2d2f7ce214fd2767fc60d73ef365",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/4ed618c1-99d6-4ab6-a79b-f734cd5bffd9_rw_1920.jpg?h=4f0d093feb6d41f48c1ad2cf074f25c8"
+        },
+        {
+          "id": "1522eb2a-bd17-4f75-a26c-d9e86897a06a",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1522eb2a-bd17-4f75-a26c-d9e86897a06a_rw_1200.jpg?h=d3ec688397b2328495a4521e4a10fb1a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1522eb2a-bd17-4f75-a26c-d9e86897a06a_rw_1920.jpg?h=e3c43469819e3c195830fea5b982a3fc"
+        }
+      ]
+    },
+    {
+      "id": "portraits",
+      "index": "06",
+      "title": "Portraits",
+      "year": "2025",
+      "line": "What lives under the surface, brought forward.",
+      "hint": "Scroll to lift each print",
+      "motion": "stack",
+      "works": [
+        {
+          "id": "00b718b5-3480-4eb0-8408-c4116b12022b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/00b718b5-3480-4eb0-8408-c4116b12022b_rw_1200.jpg?h=9dd26421b3a12e4efbb8a99beebb4a44",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/00b718b5-3480-4eb0-8408-c4116b12022b_rw_1920.jpg?h=9473b5cfde06742faf69fe1b4ba6a0e2"
+        },
+        {
+          "id": "c41c8cba-6b67-4571-88e6-8d19d5a9dba9",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/c41c8cba-6b67-4571-88e6-8d19d5a9dba9_rw_1200.jpg?h=31f6c7a6d267ed9c2526aedbe56dded4",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/c41c8cba-6b67-4571-88e6-8d19d5a9dba9_rw_1200.jpg?h=31f6c7a6d267ed9c2526aedbe56dded4"
+        },
+        {
+          "id": "0468a4d8-919f-4773-abca-039e37c8bc0b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0468a4d8-919f-4773-abca-039e37c8bc0b_rw_1200.jpg?h=2ac6d059b4e3971e2e09c79f6af287ce",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/0468a4d8-919f-4773-abca-039e37c8bc0b_rw_1920.jpg?h=51e65b4e5fe5f13f25bff7f10e300ce9"
+        },
+        {
+          "id": "d362cb47-cd0c-48e3-9549-ac2d3db5bf3c",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/d362cb47-cd0c-48e3-9549-ac2d3db5bf3c_rw_1200.jpg?h=6b606f955c31920c5c43dbae65b1008d",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/d362cb47-cd0c-48e3-9549-ac2d3db5bf3c_rw_1200.jpg?h=6b606f955c31920c5c43dbae65b1008d"
+        },
+        {
+          "id": "8a9c4e2f-9262-4038-8c09-eb9eab140622",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8a9c4e2f-9262-4038-8c09-eb9eab140622_rw_1200.jpg?h=ff6362dbc0630ff790bbf6673e4b819c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/8a9c4e2f-9262-4038-8c09-eb9eab140622_rw_1200.jpg?h=ff6362dbc0630ff790bbf6673e4b819c"
+        },
+        {
+          "id": "57d68942-d7ef-4c57-943b-58012657ec20",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/57d68942-d7ef-4c57-943b-58012657ec20_rw_1200.jpg?h=734d6d501339660a04ab76b918fe3617",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/57d68942-d7ef-4c57-943b-58012657ec20_rw_1920.jpg?h=8bf1c3a96631fcf243618bc30019fa5c"
+        },
+        {
+          "id": "45f36efb-f4c7-4622-9d4a-73d3e35ca12b",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/45f36efb-f4c7-4622-9d4a-73d3e35ca12b_rw_1200.jpg?h=35735446cb6c60e312f0980139633e7a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/45f36efb-f4c7-4622-9d4a-73d3e35ca12b_rw_1200.jpg?h=35735446cb6c60e312f0980139633e7a"
+        },
+        {
+          "id": "84ca0297-80ef-42d5-a4ab-dea3a6c29f16",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/84ca0297-80ef-42d5-a4ab-dea3a6c29f16_rw_1200.jpg?h=1480f724513360028d136d87abeeb932",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/84ca0297-80ef-42d5-a4ab-dea3a6c29f16_rw_1200.jpg?h=1480f724513360028d136d87abeeb932"
+        },
+        {
+          "id": "153b198e-360c-44d3-9e5a-fca39166bcd6",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/153b198e-360c-44d3-9e5a-fca39166bcd6_rw_1200.jpg?h=ea577fefe1b08d43c746edfedeca3a8a",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/153b198e-360c-44d3-9e5a-fca39166bcd6_rw_1920.jpg?h=792e97d4dad8e14a580b46f643914f33"
+        },
+        {
+          "id": "b98df1b3-5c31-4ca3-9a0b-3b1675d5dbeb",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b98df1b3-5c31-4ca3-9a0b-3b1675d5dbeb_rw_1200.jpg?h=f875eb5f091e498033867648fe8a48a5",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/b98df1b3-5c31-4ca3-9a0b-3b1675d5dbeb_rw_1920.jpg?h=4bc4066ccb7d9f2cf272f47745457d70"
+        },
+        {
+          "id": "1cd7610e-a255-4cb6-9f3f-c47ed3b98d61",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1cd7610e-a255-4cb6-9f3f-c47ed3b98d61_rw_1200.jpg?h=bbd7414df77b9172c8a68f19bec01d64",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/1cd7610e-a255-4cb6-9f3f-c47ed3b98d61_rw_1920.jpg?h=28b6bdc6a1b3e1a5f9b8c191c25065a3"
+        },
+        {
+          "id": "94d7d4a7-47f6-4e80-9e30-975845ee3484",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/94d7d4a7-47f6-4e80-9e30-975845ee3484_rw_1200.jpg?h=6c468e277edf1afab8fbe6b2d5bad203",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/94d7d4a7-47f6-4e80-9e30-975845ee3484_rw_1920.jpg?h=4090baff1b57ec593d62955b0fb993d4"
+        },
+        {
+          "id": "29dbb323-f6d5-4157-9c0d-32a2ed7d573e",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/29dbb323-f6d5-4157-9c0d-32a2ed7d573e_rw_1200.jpg?h=a071174fa5cf0afc5fcd8718ed5e7bd4",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/29dbb323-f6d5-4157-9c0d-32a2ed7d573e_rw_1920.jpg?h=76e57144f3e4e3a7cbff26e42a05f491"
+        },
+        {
+          "id": "5f5cfe0f-dac8-417c-9fd0-ba2aa29ea779",
+          "src": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/5f5cfe0f-dac8-417c-9fd0-ba2aa29ea779_rw_1200.jpg?h=0a3845f96ea84850faac1493fd03338c",
+          "full": "https://cdn.myportfolio.com/4168e4b0-97d9-44a1-8fa7-48a8dd44b14e/5f5cfe0f-dac8-417c-9fd0-ba2aa29ea779_rw_1200.jpg?h=0a3845f96ea84850faac1493fd03338c"
+        }
+      ]
+    }
+  ]
+}

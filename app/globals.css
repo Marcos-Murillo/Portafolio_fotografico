@@ -1,26 +1,137 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --wall: #350707;
+  --wall-deep: #1a0404;
+  --header: #191919;
+  --paper: #f3efe6;
+  --muted: #a9a9a9;
+  --background: var(--wall);
+  --foreground: #ffffff;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-outfit);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--wall);
+  scrollbar-color: #6a3030 var(--wall);
+  scroll-padding-top: 3.5rem;
 }
 
 body {
-  background: var(--background);
+  background:
+    radial-gradient(1200px 700px at 50% -10%, rgba(255, 255, 255, 0.05), transparent 55%),
+    var(--wall);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-outfit), sans-serif;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.22;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--paper);
+  color: var(--wall);
+}
+
+:focus-visible {
+  outline: 1px solid var(--paper);
+  outline-offset: 3px;
+}
+
+@keyframes plaque-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.plaque-in {
+  animation: plaque-in 0.55s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plaque-in {
+    animation: none;
+  }
+
+  [data-stick] {
+    height: auto !important;
+  }
+
+  [data-stick] > section {
+    position: static;
+    height: auto;
+    overflow: visible;
+  }
+
+  [data-motion="lateral"] [data-track],
+  [data-motion="rush"] [data-track] {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    height: auto;
+  }
+
+  [data-motion="lateral"] [data-plaque],
+  [data-motion="rush"] [data-plaque] {
+    position: static;
+    width: auto;
+    background: none;
+  }
+
+  [data-motion="lateral"] [data-lead],
+  [data-motion="rush"] [data-lead] {
+    display: none;
+  }
+
+  [data-motion="lateral"],
+  [data-motion="rush"],
+  [data-motion="dolly"],
+  [data-motion="stack"] {
+    height: auto;
+    width: auto;
+    margin-left: 0;
+    overflow: visible;
+  }
+
+  [data-motion="lateral"] figure,
+  [data-motion="rush"] figure {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  [data-motion="lateral"] img,
+  [data-motion="rush"] img {
+    width: 100%;
+    height: auto;
+  }
+
+  [data-motion="stack"] [data-stack-stage] {
+    position: static;
+    inset: auto;
+    overflow: visible;
+    padding: 12rem 1rem 2rem;
+  }
+
+  [data-motion="stack"] [data-card] {
+    position: relative;
+    inset: auto;
+    margin-bottom: 2rem;
+  }
 }

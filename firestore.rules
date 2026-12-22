@@ -1,0 +1,93 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: rooms
+    // Document ID: slug matching ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    // Fields:
+    //   - id: string (required, same as document ID, immutable)
+    //   - index: string (required, 2 chars)
+    //   - title: string (required, 1-80)
+    //   - year: string (required, 0-12)
+    //   - line: string (required, 0-400)
+    //   - hint: string (required, 0-160)
+    //   - motion: string (required, lateral|dolly|slide|focus|rush|stack)
+    //   - video: string (optional, 0-500)
+    //   - order: int (required, 0-99)
+    //   - works: list (required, max 80 photograph maps)
+    //
+    // The public exhibition reads these rooms without signing in.
+    // Only a signed-in curator can write. Public signup is disabled.
+    //
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isCurator() {
+      return isAuthenticated()
+        && request.auth.token.email == "juan.quintero@correounivalle.edu.co"
+        && request.auth.token.email_verified == true;
+    }
+
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    function validStringLength(field, minLen, maxLen) {
+      return request.resource.data[field] is string
+        && request.resource.data[field].size() >= minLen
+        && request.resource.data[field].size() <= maxLen;
+    }
+
+    function isValidOptionalString(field, minLen, maxLen) {
+      return !(field in request.resource.data)
+        || (request.resource.data[field] is string
+          && request.resource.data[field].size() >= minLen
+          && request.resource.data[field].size() <= maxLen);
+    }
+
+    function isValidRoom(roomId) {
+      return hasOnlyAllowedFields(['id', 'index', 'title', 'year', 'line', 'hint', 'motion', 'video', 'order', 'works'])
+        && hasRequiredFields(['id', 'index', 'title', 'year', 'line', 'hint', 'motion', 'order', 'works'])
+        && request.resource.data.id == roomId
+        && request.resource.data.id.matches('^[a-z0-9]+(?:-[a-z0-9]+)*$')
+        && validStringLength('id', 1, 40)
+        && validStringLength('index', 2, 2)
+        && validStringLength('title', 1, 80)
+        && validStringLength('year', 0, 12)
+        && validStringLength('line', 0, 400)
+        && validStringLength('hint', 0, 160)
+        && request.resource.data.motion in ['lateral', 'dolly', 'slide', 'focus', 'rush', 'stack']
+        && isValidOptionalString('video', 1, 500)
+        && request.resource.data.order is int
+        && request.resource.data.order >= 0
+        && request.resource.data.order <= 99
+        && request.resource.data.works is list
+        && request.resource.data.works.size() <= 80;
+    }
+
+    function idUnchanged() {
+      return request.resource.data.id == resource.data.id;
+    }
+
+    match /rooms/{roomId} {
+      allow read: if true;
+      allow create: if isCurator() && isValidRoom(roomId);
+      allow update: if isCurator() && isValidRoom(roomId) && idUnchanged();
+      allow delete: if isCurator();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
